@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video hay lắm, xem đi!</title>
+    <style>
+        body {
+            margin: 0;
+            background: black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        iframe {
+            width: 100%;
+            max-width: 800px;
+            aspect-ratio: 16 / 9; /* Giữ tỷ lệ video */
+            border: none;
+        }
+    </style>
+</head>
+<body>
+    <iframe 
+        src="https://www.youtube.com/embed/DLzxrzFCyOs?autoplay=1&mute=1&loop=1&playlist=DLzxrzFCyOs" 
+        title="Rick Astley - Never Gonna Give You Up" 
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+        allowfullscreen>
+    </iframe>
+</body>
+</html>
